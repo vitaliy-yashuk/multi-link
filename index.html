@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Виталий Ящук — установка бризеров</title>
-<meta name="description" content="Виталий Ящук — установка бризеров. Приточная вентиляция с очисткой воздуха. Телефон, Telegram, WhatsApp, MAX.">
-<meta name="theme-color" content="#f2f7fb">
-<meta property="og:title" content="Виталий Ящук — установка бризеров">
+<title>Виталий Ящук — продажа и установка бризеров</title>
+<meta name="description" content="Виталий Ящук — продажа и установка бризеров. Приточная вентиляция с очисткой воздуха. Телефон, Telegram, WhatsApp, MAX.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Виталий Ящук — продажа и установка бризеров">
 <meta property="og:description" content="Приточная вентиляция с очисткой воздуха. Телефон, Telegram, WhatsApp, MAX.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
@@ -17,7 +17,6 @@
     --muted:#5c7285;
     --line:rgba(15,36,51,.10);
     --accent:#0284c7;
-    --surface:rgba(255,255,255,.82);
   }
   *{box-sizing:border-box}
   html,body{min-height:100%}
@@ -27,11 +26,7 @@
     min-height:100svh;
     font-family:"Inter","SF Pro Display",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
     color:var(--ink);
-    background:
-      radial-gradient(60rem 40rem at 15% -10%, rgba(125,211,252,.42), transparent 60%),
-      radial-gradient(45rem 35rem at 110% 15%, rgba(167,243,208,.38), transparent 60%),
-      radial-gradient(40rem 30rem at 50% 115%, rgba(191,219,254,.5), transparent 65%),
-      #f2f7fb;
+    background:#fff;
     display:flex;
     flex-direction:column;
     align-items:center;
@@ -44,10 +39,12 @@
     width:100%;
     max-width:430px;
     padding:24px;
-    background:var(--surface);
-    -webkit-backdrop-filter:blur(14px);
-    backdrop-filter:blur(14px);
-    border:1px solid rgba(255,255,255,.9);
+    background:
+      radial-gradient(120% 80% at 8% -6%, rgba(125,211,252,.48), transparent 62%),
+      radial-gradient(100% 70% at 104% 10%, rgba(167,243,208,.42), transparent 62%),
+      radial-gradient(110% 75% at 50% 110%, rgba(191,219,254,.55), transparent 68%),
+      #f3f8fc;
+    border:1px solid rgba(15,36,51,.06);
     border-radius:32px;
     box-shadow:0 24px 60px -24px rgba(15,36,51,.25), 0 2px 6px rgba(15,36,51,.04);
     display:flex;
@@ -83,6 +80,7 @@
     display:inline-flex;
     align-items:center;
     margin-bottom:10px;
+    max-width:100%;
     padding:6px 12px;
     border:1px solid #bae6fd;
     border-radius:999px;
@@ -90,8 +88,11 @@
     color:#0369a1;
     font-size:11.5px;
     font-weight:700;
+    line-height:1.35;
     letter-spacing:.07em;
+    text-align:center;
     text-transform:uppercase;
+    text-wrap:balance;
   }
   .lead{
     margin:0;
@@ -202,6 +203,7 @@
   @media (max-width:360px){
     .card{padding:20px;border-radius:26px}
     h1{font-size:23px}
+    .badge{font-size:11px;letter-spacing:.04em}
     .value{font-size:15px}
     .btn{gap:12px;padding:11px 12px}
     .ico{flex-basis:40px;width:40px;height:40px}
@@ -225,6 +227,7 @@
 <body>
   <main class="card">
     <header class="hero">
+      <!-- Аватар с иконкой воздуха временно убран; вернуть — раскомментировать блок.
       <div class="avatar" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
           <path d="M3 8h11.5a3 3 0 1 0-3-3"/>
@@ -232,8 +235,9 @@
           <path d="M3 16h8a2.5 2.5 0 1 1-2.5 2.5"/>
         </svg>
       </div>
+      -->
       <h1>Виталий Ящук</h1>
-      <span class="badge">Установка бризеров</span>
+      <span class="badge">Продажа и установка бризеров</span>
       <p class="lead">Приточная вентиляция с очисткой воздуха — свежий воздух без сквозняков и пыли</p>
     </header>
 
