@@ -185,6 +185,16 @@
   }
   .btn:hover .arrow{transform:translateX(2px)}
   .btn-primary .arrow{color:rgba(255,255,255,.55)}
+  .footnote{
+    margin:16px 0 0;
+    padding-top:12px;
+    border-top:1px solid var(--line);
+    color:#7b8d9c;
+    font-size:12px;
+    line-height:1.45;
+    text-align:center;
+    text-wrap:pretty;
+  }
   @media (max-width:360px){
     .card{padding:26px 16px 20px;border-radius:26px}
     h1{font-size:23px}
@@ -202,6 +212,7 @@
     .avatar svg{width:34px;height:34px}
     .hero{margin-bottom:16px}
     h1{font-size:23px}
+    .footnote{margin-top:12px;padding-top:10px}
   }
   @media (prefers-reduced-motion:reduce){
     .btn,.arrow{transition:none}
@@ -263,7 +274,7 @@
           </svg>
         </span>
         <span class="txt">
-          <span class="label">WhatsApp</span>
+          <span class="label">WhatsApp*</span>
           <span class="value">Написать сообщение</span>
         </span>
         <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -286,6 +297,8 @@
         </svg>
       </a>
     </nav>
+
+    <p class="footnote">* Принадлежит компании Meta, признанной экстремистской организацией и запрещённой на территории Российской Федерации.</p>
   </main>
 </body>
 </html>
