@@ -33,22 +33,25 @@
       radial-gradient(40rem 30rem at 50% 115%, rgba(191,219,254,.5), transparent 65%),
       #f2f7fb;
     display:flex;
+    flex-direction:column;
     align-items:center;
     justify-content:center;
-    padding:max(28px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(28px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+    padding:max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
     -webkit-font-smoothing:antialiased;
     text-rendering:optimizeLegibility;
   }
   .card{
     width:100%;
     max-width:430px;
-    padding:30px 22px 24px;
+    padding:24px;
     background:var(--surface);
     -webkit-backdrop-filter:blur(14px);
     backdrop-filter:blur(14px);
     border:1px solid rgba(255,255,255,.9);
     border-radius:32px;
     box-shadow:0 24px 60px -24px rgba(15,36,51,.25), 0 2px 6px rgba(15,36,51,.04);
+    display:flex;
+    flex-direction:column;
   }
   .hero{
     display:flex;
@@ -195,8 +198,12 @@
     text-align:center;
     text-wrap:pretty;
   }
+  @media (max-width:480px){
+    .card{flex:1 0 auto}
+    .links{margin-top:auto;margin-bottom:auto}
+  }
   @media (max-width:360px){
-    .card{padding:26px 16px 20px;border-radius:26px}
+    .card{padding:20px;border-radius:26px}
     h1{font-size:23px}
     .value{font-size:15px}
     .btn{gap:12px;padding:11px 12px}
@@ -206,8 +213,7 @@
     .btn-primary .arrow{display:none}
   }
   @media (max-height:560px){
-    body{padding-top:max(16px, env(safe-area-inset-top));padding-bottom:max(16px, env(safe-area-inset-bottom))}
-    .card{padding-top:20px;padding-bottom:18px}
+    .card{padding:16px}
     .avatar{width:64px;height:64px;margin-bottom:12px}
     .avatar svg{width:34px;height:34px}
     .hero{margin-bottom:16px}
