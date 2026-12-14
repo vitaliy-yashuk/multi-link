@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Виталий Ящук — установка бризеров</title>
 <meta name="description" content="Виталий Ящук — установка бризеров. Приточная вентиляция с очисткой воздуха. Телефон, Telegram, WhatsApp, MAX.">
 <meta name="theme-color" content="#f2f7fb">
@@ -23,6 +23,7 @@
   html,body{min-height:100%}
   body{
     margin:0;
+    min-height:100vh;
     min-height:100svh;
     font-family:"Inter","SF Pro Display",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
     color:var(--ink);
@@ -34,7 +35,7 @@
     display:flex;
     align-items:center;
     justify-content:center;
-    padding:28px 16px;
+    padding:max(28px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(28px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
     -webkit-font-smoothing:antialiased;
     text-rendering:optimizeLegibility;
   }
@@ -173,7 +174,7 @@
     overflow-wrap:anywhere;
   }
   .btn-primary .label{color:rgba(255,255,255,.62)}
-  .btn-primary .value{font-size:18px;font-weight:700}
+  .btn-primary .value{font-size:18px;font-size:clamp(13px,4.9vw,18px);font-weight:700;white-space:nowrap}
   .arrow{
     flex:0 0 18px;
     width:18px;
@@ -187,9 +188,19 @@
     .card{padding:26px 16px 20px;border-radius:26px}
     h1{font-size:23px}
     .value{font-size:15px}
-    .btn-primary .value{font-size:16.5px}
     .btn{gap:12px;padding:11px 12px}
     .ico{flex-basis:40px;width:40px;height:40px}
+  }
+  @media (max-width:320px){
+    .btn-primary .arrow{display:none}
+  }
+  @media (max-height:560px){
+    body{padding-top:max(16px, env(safe-area-inset-top));padding-bottom:max(16px, env(safe-area-inset-bottom))}
+    .card{padding-top:20px;padding-bottom:18px}
+    .avatar{width:64px;height:64px;margin-bottom:12px}
+    .avatar svg{width:34px;height:34px}
+    .hero{margin-bottom:16px}
+    h1{font-size:23px}
   }
   @media (prefers-reduced-motion:reduce){
     .btn,.arrow{transition:none}
