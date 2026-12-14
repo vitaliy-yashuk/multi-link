@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Виталий Ящук — продажа и установка бризеров</title>
-<meta name="description" content="Виталий Ящук — продажа и установка бризеров. Приточная вентиляция с очисткой воздуха. Телефон, Telegram, WhatsApp, MAX.">
+<meta name="description" content="Виталий Ящук — продажа и установка бризеров в Москве и области. Бренды TION, Ballu, airnanny и другие. Приточная вентиляция с очисткой воздуха. Телефон, Telegram, WhatsApp, MAX.">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="Виталий Ящук — продажа и установка бризеров">
-<meta property="og:description" content="Приточная вентиляция с очисткой воздуха. Телефон, Telegram, WhatsApp, MAX.">
+<meta property="og:description" content="Москва и область. Бренды TION, Ballu, airnanny и другие. Приточная вентиляция с очисткой воздуха. Телефон, Telegram, WhatsApp, MAX.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2338bdf8'/%3E%3Cstop offset='1' stop-color='%230369a1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='30' fill='url(%23g)'/%3E%3Cpath d='M18 26h20a5 5 0 1 0-5-5M18 34h26a5 5 0 1 1-5 5M18 42h14a4 4 0 1 1-4 4' fill='none' stroke='%23fff' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
@@ -100,6 +100,36 @@
     color:var(--muted);
     font-size:14.5px;
     line-height:1.45;
+  }
+  .meta{
+    margin:10px 0 0;
+    max-width:300px;
+    color:var(--muted);
+    font-size:12.5px;
+    line-height:1.45;
+    text-wrap:balance;
+  }
+  .meta-geo{color:#0369a1;font-weight:700}
+  .perks{
+    margin:12px 0 0;
+    padding:0;
+    list-style:none;
+    display:inline-grid;
+    gap:4px;
+    text-align:left;
+    color:#38566b;
+    font-size:12.5px;
+    line-height:1.4;
+  }
+  .perks li{display:flex;align-items:baseline;gap:8px}
+  .perks li::before{
+    content:"";
+    flex:0 0 5px;
+    width:5px;
+    height:5px;
+    border-radius:50%;
+    background:var(--accent);
+    transform:translateY(-1px);
   }
   .links{
     display:flex;
@@ -200,6 +230,7 @@
     .card{padding:20px;border-radius:26px}
     h1{font-size:23px}
     .badge{font-size:11px;letter-spacing:.04em}
+    .meta,.perks{font-size:11.5px}
     .value{font-size:15px}
     .btn{gap:12px;padding:11px 12px}
     .ico{flex-basis:40px;width:40px;height:40px}
@@ -235,6 +266,12 @@
       <h1>Виталий Ящук</h1>
       <span class="badge">Продажа и установка бризеров</span>
       <p class="lead">Приточная вентиляция с очисткой воздуха — свежий воздух без сквозняков и пыли</p>
+      <p class="meta"><span class="meta-geo">Москва и область</span> · Бренды: TION, Ballu, airnanny и другие</p>
+      <ul class="perks" aria-label="Преимущества">
+        <li>Подача свежего воздуха с улицы</li>
+        <li>Фильтрация пыли и выхлопов</li>
+        <li>Тихая работа</li>
+      </ul>
     </header>
 
     <nav class="links" aria-label="Контакты">
